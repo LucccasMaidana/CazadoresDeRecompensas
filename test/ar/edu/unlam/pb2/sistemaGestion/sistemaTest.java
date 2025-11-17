@@ -11,6 +11,17 @@ public class sistemaTest {
 		Cazador urb = new CazadorUrbano();
 		Cazador rur = new CazadorRural();
 		Cazador sig = new CazadorSigiloso();
+
+		assertNotNull(urb);
+		assertNotNull(rur);
+		assertNotNull(sig);
+	}
+	
+	@Test
+	public void seCreaUnaClaseProfugo() {
+		Profugo pro = new Profugo();
+		
+		assertNotNull(pro);
 	}
 
 }
