@@ -1,0 +1,8 @@
+/bin/
+# Archivos de configuración de Eclipse
+.classpath
+.project
+.settings/
+
+# Archivos binarios generados automáticamente
+bin/
